@@ -1,0 +1,69 @@
+==============================================
+MANUEL D’UTILISATION – GESTION DES CONTACTS ET APPELS
+==============================================
+
+Université de Toamasina
+----------------------------------------------
+Faculté : Mathématiques, Informatiques et Applications
+Auteur : Rodi Brian
+Niveau : L3 MIA
+Année universitaire : 2019-2020
+
+----------------------------------------------
+SOMMAIRE
+----------------------------------------------
+A. Présentation du programme
+B. Fonctionnalités principales
+C. Mode d’utilisation
+D. Base de données
+E. À propos
+
+----------------------------------------------
+A. Présentation du programme
+----------------------------------------------
+Le programme est une application développée en **C++/Qt** pour la gestion de contacts et l’enregistrement des appels.  
+Il permet de :  
+- Ajouter, consulter et supprimer des contacts.  
+- Passer et suivre la durée des appels.  
+- Consulter l’historique des appels passés.  
+- Afficher les informations des contacts de manière claire.
+
+----------------------------------------------
+B. Fonctionnalités principales
+----------------------------------------------
+1. **Contacts**  
+   - Ajouter un nouveau contact (Nom + Numéro).  
+   - Supprimer un contact existant.  
+   - Appeler un contact depuis la liste.  
+
+2. **Appels**  
+   - Saisir un numéro et initier un appel.  
+   - Chronomètre automatique de la durée d’appel.  
+   - Enregistrement automatique de l’historique des appels.  
+   - Terminer l’appel avec affichage de la durée.  
+
+3. **Historique**  
+   - Liste des appels précédents avec durée et contact associé.  
+   - Bouton pour vider l’historique.  
+
+----------------------------------------------
+C. Mode d’utilisation
+----------------------------------------------
+- Sur la page d’accueil, saisir le numéro à appeler ou sélectionner un contact.  
+- Cliquer sur **Appel** pour démarrer le chronomètre et afficher la durée.  
+- Cliquer sur **Terminer l’appel** pour arrêter le chronomètre et enregistrer l’appel.  
+- Pour ajouter un contact : cliquer sur **Ajouter**, remplir le nom et le numéro, puis **Enregistrer**.  
+- Pour supprimer un contact : sélectionner le contact et cliquer sur **Supprimer**.  
+- Pour consulter l’historique : accéder à l’onglet Historique.  
+
+----------------------------------------------
+D. Base de données
+----------------------------------------------
+- Les contacts et l’historique sont stockés via un système SQL interne.  
+- La base gère automatiquement les identifiants et la récupération des informations.  
+
+----------------------------------------------
+E. À propos
+----------------------------------------------
+Cette application est conçue pour faciliter la gestion des contacts et la supervision des appels dans un environnement simple et graphique.  
+Elle est adaptée à un usage académique et de démonstration pour la gestion de petites bases de données de contacts.

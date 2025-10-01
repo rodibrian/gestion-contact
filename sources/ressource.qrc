@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>img/icons8_add_48px.png</file>
+        <file>img/icons8_clock_26px.png</file>
+        <file>img/icons8_contact_details_48px.png</file>
+        <file>img/icons8_contacts_40px.png</file>
+        <file>img/icons8_home_24px.png</file>
+        <file>img/icons8_info_30px.png</file>
+        <file>img/icons8_phone_30px.png</file>
+        <file>img/icons8_add_30px.png</file>
+        <file>img/icons8_remove_100px.png</file>
+        <file>img/icons8_circled_0_c_24px.png</file>
+        <file>img/icons8_end_call_48px.png</file>
+        <file>img/icons8_cancel_48px.png</file>
+        <file>img/icons8_save_30px.png</file>
+        <file>img/icons8_save_64px.png</file>
+        <file>img/phone.jpg</file>
+    </qresource>
+</RCC>
